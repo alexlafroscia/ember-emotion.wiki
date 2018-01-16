@@ -1,5 +1,3 @@
-# Dynamic emotion styles
-
 With Ember's binding system, you can create an experience similar to `react-emotion`, where the state of the component drives the styles directly.
 
 ## Dynamically computing a CSS class on the wrapping element
