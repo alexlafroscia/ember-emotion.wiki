@@ -5,4 +5,4 @@
 
 ## Helpers
 
-- [`emotion-class`](Helpers: emotion-class)
+- [`emotion-class`](emotion-class-helper)
