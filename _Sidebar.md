@@ -4,4 +4,4 @@
 
 # Usage Examples
 
-- [Without a `styles.js` file](usage-without-styles-js)
+- [Without a `styles.js` file](Usage-without-a-styles-file)
