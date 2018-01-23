@@ -17,3 +17,13 @@ import ResolveStyles from 'ember-emotion/mixins/resolver';
 
 export default Resolver.extend(ResolveStyles);
 ```
+
+# Overwriting the `emotion` version
+
+If you want a different version of `emotion` than the one that's defined by an addon, you can add `emotion` as a direct dependency of your app
+
+```bash
+yarn add emotion
+```
+
+Your version should override the version defined by the addon, importing yours instead.
