@@ -1,3 +1,5 @@
+- [Installation](installation)
+
 # Helpers
 
 - [`emotion-class`](emotion-class-helper)
