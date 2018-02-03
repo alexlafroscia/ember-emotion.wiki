@@ -2,7 +2,7 @@
 
 - [Installation](installation)
 
-# Features and Examples
+# Examples
 
 - [`babel-plugin-emotion`](babel-plugin-emotion)
 - [Dynamically computing styles](Dynamic-emotion-styles)
